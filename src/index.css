@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #070b0e;
+    color: #eef3f5;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature soft dark radial vignette matching the square reference video */
+.map-vignette {
+  background: radial-gradient(
+    ellipse 76% 76% at 50% 50%,
+    rgba(2, 8, 12, 0) 42%,
+    rgba(2, 8, 12, 0.38) 74%,
+    rgba(1, 4, 7, 0.88) 100%
+  );
+}

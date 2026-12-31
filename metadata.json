@@ -1,0 +1,6 @@
+{
+  "name": "Square World Relief Map",
+  "description": "An interactive 1:1 square satellite-relief and bathymetric world map with smooth continuous sideways panning, zoom, and detailed country borders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
